@@ -38,3 +38,4 @@ NeuraFace is a desktop application that uses computer vision and deep learning t
 ```bash
 pip install pyside6 opencv-python deepface numpy
 python neuraface.py
+ 
